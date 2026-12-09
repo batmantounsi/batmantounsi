@@ -1,6 +1,6 @@
  <div align="center">
 
-# ✦ AZIZ BATTIKH
+# ✦ 
 
 ### Software Engineering Student · Aspiring Software Developer
 
@@ -19,7 +19,7 @@
 ## ◈ ABOUT ME
 
 ```yaml
-name: Aziz Battikh
+name: Mohamed Aziz Battikh
 location: Tunisia 🇹🇳
 education: Computer Science — Software Engineering
 role: Software Engineering Student
