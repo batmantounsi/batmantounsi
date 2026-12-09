@@ -72,7 +72,7 @@ A university-oriented web application developed as part of my academic project.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=batmantounsi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=batmantounsi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=batmantounsi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)
 
